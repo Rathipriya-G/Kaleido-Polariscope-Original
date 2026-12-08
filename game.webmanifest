@@ -1,0 +1,9 @@
+{
+  "name": "Kaleido Polariscope — Glassbound",
+  "short_name": "Kaleido",
+  "description": "A stained-glass stealth puzzle about precision alignment.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#100d25",
+  "theme_color": "#100d25"
+}

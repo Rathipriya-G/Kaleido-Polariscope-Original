@@ -1,0 +1,3 @@
+# Difficulty tuning
+
+The game uses stability as its time pressure. Level 1 has three targets, a wider alignment tolerance, and a gentler drain rate. Level 2 increases the target count to five, tightens the tolerance, and increases drain. Focus reduces the drain to reward careful timing. The second stage adds a balance penalty when the payload moves too far from centre. These values live in the level configuration near the top of the game script.

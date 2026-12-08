@@ -1,0 +1,3 @@
+# Player guide
+
+Take small turns rather than spinning continuously. Watch the target axes around the rose window, then rotate the golden beam until it is close to a target's direction. Hold Space to focus and reveal that stress line. The HUD tracks revealed lines and remaining stability. In the cathedral, use A and D to correct the crystal beam whenever the payload drifts away from the middle. Restart at any time to retry the current stage.

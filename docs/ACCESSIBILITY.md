@@ -1,0 +1,3 @@
+# Accessibility notes
+
+The canvas has an accessible label, while instructions and status values are also presented as regular page text. Primary actions use native buttons and can be reached by keyboard. The responsive layout keeps the console and restart control available on narrow screens. Colour is reinforced with labels, numbers, and check marks. A future improvement is live screen-reader announcements for target reveals.
